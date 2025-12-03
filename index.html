@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>app-ads.txt – Yetkili Reklam Satıcıları</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #f5f7ff 0, #eef2f7 40%, #dde3f0 100%);
+      color: #1f2933;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 24px 28px;
+      border-radius: 16px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      max-width: 520px;
+      width: 100%;
+    }
+
+    .title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+
+    .code-block {
+      font-family: "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono",
+        "Courier New", monospace;
+      background: #0f172a;
+      color: #e5e7eb;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      overflow-x: auto;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #4338ca;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+
+    .footer {
+      font-size: 0.78rem;
+      color: #9ca3af;
+      margin-top: 16px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      margin-right: 6px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      color: #16a34a;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="title">app-ads.txt Yapılandırması</h1>
+    <p class="subtitle">
+      Bu sayfa, mobil uygulama için yetkili reklam satıcılarını belirtmek amacıyla
+      kullanılan <strong>app-ads.txt</strong> dosyasını barındıran alan adını temsil eder.
+    </p>
+
+    <div>
+      <span class="tag">Google AdMob</span>
+      <span class="tag">IAB app-ads.txt</span>
+    </div>
+
+    <h2 class="section-title">Yetkili Satıcı Kaydı</h2>
+    <div class="code-block">
+      google.com, pub-8108993528136038, DIRECT, f08c47fec0942fa0
+    </div>
+    <p style="font-size: 0.85rem; color: #4b5563;">
+      Bu satır, bu alandaki mobil uygulama(lar) için Google AdMob hesap
+      numarasını (<strong>pub-8108993528136038</strong>) yetkili reklam satıcısı olarak tanımlar.
+    </p>
+
+    <h2 class="section-title">Dosya Konumu</h2>
+    <p style="font-size: 0.85rem; color: #4b5563; margin-bottom: 4px;">
+      IAB spesifikasyonuna göre app-ads.txt dosyası kök dizinde yer almalıdır:
+    </p>
+    <div class="code-block">
+      /app-ads.txt
+    </div>
+
+    <div class="status">
+      <span class="status-dot"></span>
+      app-ads.txt dosyası bu alan adının kök dizininde barındırılmaktadır.
+    </div>
+
+    <p class="footer">
+      Bu sayfa yalnızca doğrulama ve şeffaflık amacıyla hazırlanmıştır.
+      Kullanıcılar için ek bir işlem veya etkileşim gerektirmez.
+    </p>
+  </main>
+</body>
+</html>
